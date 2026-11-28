@@ -11,9 +11,10 @@
 | Développeur | GitHub | LinkedIn |
 | :--- | :--- | :--- |
 | **Nathan Lion** | [@nkiwi71](https://github.com/nkiwi71) | [LinkedIn](https://www.linkedin.com/in/nathanlion/) |
+| **Lilou Walkowiak** | [@lilouwalkowiak](https://github.com/lilouwalkowiak) | [LinkedIn](https://www.linkedin.com/in/lilou-walkowiak/) |
 | **Esteban Georget** | [@HPOULETO](https://github.com/HPOULETO) | [LinkedIn](https://www.linkedin.com/in/esteban-georget/) |
 | **Nolhan Robelin** | [@Nolhan-robelin](https://github.com/Nolhan-robelin) | [LinkedIn](https://www.linkedin.com/in/nolhan-robelin-82432a44a/) |
-| **Lilou Walkowiak** | [@lilouwalkowiak](https://github.com/lilouwalkowiak) | [LinkedIn](https://www.linkedin.com/in/lilou-walkowiak/) |
+
 ---
 
 ## 🎭 Le Concept
